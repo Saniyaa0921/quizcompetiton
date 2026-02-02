@@ -1,0 +1,73 @@
+!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="box">
+    <h2>Quiz Questions</h2>
+
+    <form action="result.html">
+
+       <form>
+
+<!-- Q1 -->
+<p><b>1. HTML stands for?</b></p>
+<input type="radio" name="q1" value="correct"> Hyper Text Markup Language <br>
+<input type="radio" name="q1" value="wrong"> High Text Machine Language <br>
+<input type="radio" name="q1" value="wrong"> Hyperlink Text Mark Language <br>
+<input type="radio" name="q1" value="wrong"> Home Tool Markup Language <br><br>
+
+<!-- Q2 -->
+<p><b>2. Which tag is used to apply CSS?</b></p>
+<input type="radio" name="q2" value="wrong"> &lt;css&gt; <br>
+<input type="radio" name="q2" value="wrong"> &lt;script&gt; <br>
+<input type="radio" name="q2" value="correct"> &lt;style&gt; <br>
+<input type="radio" name="q2" value="wrong"> &lt;link&gt; <br><br>
+
+<!-- Q3 -->
+<p><b>3. Which property is used to change text color in CSS?</b></p>
+<input type="radio" name="q3" value="wrong"> text-color <br>
+<input type="radio" name="q3" value="wrong"> fgcolor <br>
+<input type="radio" name="q3" value="correct"> color <br>
+<input type="radio" name="q3" value="wrong"> font-color <br><br>
+
+<!-- Q4 -->
+<p><b>4. Which tag is used to create a hyperlink?</b></p>
+<input type="radio" name="q4" value="wrong"> &lt;link&gt; <br>
+<input type="radio" name="q4" value="correct"> &lt;a&gt; <br>
+<input type="radio" name="q4" value="wrong"> &lt;href&gt; <br>
+<input type="radio" name="q4" value="wrong"> &lt;url&gt; <br><br>
+
+<!-- Q5 -->
+<p><b>5. Which HTML tag is used for largest heading?</b></p>
+<input type="radio" name="q5" value="wrong"> &lt;h6&gt; <br>
+<input type="radio" name="q5" value="wrong"> &lt;heading&gt; <br>
+<input type="radio" name="q5" value="correct"> &lt;h1&gt; <br>
+<input type="radio" name="q5" value="wrong"> &lt;head&gt; <br><br>
+
+<button type="button" class="btn" onclick="checkQuiz()">Submit Quiz</button>
+
+</form>
+<script>
+function checkQuiz(){
+    var score = 0;
+
+    var q1 = document.querySelector('input[name="q1"]:checked');
+    var q2 = document.querySelector('input[name="q2"]:checked');
+    var q3 = document.querySelector('input[name="q3"]:checked');
+    var q4 = document.querySelector('input[name="q4"]:checked');
+    var q5 = document.querySelector('input[name="q5"]:checked');
+
+    if(q1 && q1.value === "correct") score++;
+    if(q2 && q2.value === "correct") score++;
+    if(q3 && q3.value === "correct") score++;
+    if(q4 && q4.value === "correct") score++;
+    if(q5 && q5.value === "correct") score++;
+
+    alert("You scored " + score + " out of 5");
+}
+</script>
+</body>
